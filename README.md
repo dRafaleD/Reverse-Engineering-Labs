@@ -86,6 +86,7 @@ The goal is to understand how compiled programs work internally by exploring top
 - [Day 71 — Transactional Record Parsing and Output Integrity](labs/71-transactional-record-parsing/notes.md)
 - [Day 72 — Signedness and Explicit Byte Decoding](labs/72-signedness-and-explicit-byte-decoding/notes.md)
 - [Day 73 — Fixed-Point Decoding and Range Validation](labs/73-fixed-point-decoding-and-range-validation/notes.md)
+- [Day 74 — Checked Fixed-Point Addition](labs/74-checked-fixed-point-addition/notes.md)
 
 ## Learning Approach
 
@@ -110,8 +111,7 @@ In this repository, I will explore concepts such as:
 
 It serves as both a quick refresher for myself and a guide for others interested in this subject.
 
-
 ## Latest lab
 
-- **Day 73 — Fixed-Point Decoding and Range Validation**
-- [English notes](labs/73-fixed-point-decoding-and-range-validation/notes.md) · [Türkçe notlar](labs/73-fixed-point-decoding-and-range-validation/notes.tr.md) · [Exercise](labs/73-fixed-point-decoding-and-range-validation/fixed_point.c)
+- **Day 74 — Checked Fixed-Point Addition**
+- [English notes](labs/74-checked-fixed-point-addition/notes.md) · [Türkçe notlar](labs/74-checked-fixed-point-addition/notes.tr.md) · [Exercise](labs/74-checked-fixed-point-addition/checked_add.c)
