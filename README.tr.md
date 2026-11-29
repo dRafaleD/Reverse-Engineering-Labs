@@ -86,6 +86,7 @@ Amaç; C, assembly, bellek, binary formatları, debugging ve statik/dinamik anal
 - [Gün 71 — İşlemsel Kayıt Ayrıştırma ve Çıktı Bütünlüğü](labs/71-transactional-record-parsing/notes.tr.md)
 - [Gün 72 — İşaretli Sayılar ve Açık Bayt Çözümleme](labs/72-signedness-and-explicit-byte-decoding/notes.tr.md)
 - [Gün 73 — Sabit Noktalı Sayı Çözümleme ve Aralık Kontrolü](labs/73-fixed-point-decoding-and-range-validation/notes.tr.md)
+- [Gün 74 — Kontrollü Sabit Noktalı Toplama](labs/74-checked-fixed-point-addition/notes.tr.md)
 
 ## Reverse Engineering Nedir?
 
@@ -105,3 +106,8 @@ Bu repository içinde zamanla şu konular yer alacak:
 - Ghidra ve GDB
 
 Bu repo hem kendi tekrar notlarım hem de konuya ilgi duyanlar için basit bir öğrenme rehberi olarak kullanılabilir.
+
+## En yeni lab
+
+- **Gün 74 — Kontrollü Sabit Noktalı Toplama**
+- [Türkçe notlar](labs/74-checked-fixed-point-addition/notes.tr.md) · [English notes](labs/74-checked-fixed-point-addition/notes.md) · [Uygulama](labs/74-checked-fixed-point-addition/checked_add.c)
