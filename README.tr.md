@@ -87,6 +87,7 @@ Amaç; C, assembly, bellek, binary formatları, debugging ve statik/dinamik anal
 - [Gün 72 — İşaretli Sayılar ve Açık Bayt Çözümleme](labs/72-signedness-and-explicit-byte-decoding/notes.tr.md)
 - [Gün 73 — Sabit Noktalı Sayı Çözümleme ve Aralık Kontrolü](labs/73-fixed-point-decoding-and-range-validation/notes.tr.md)
 - [Gün 74 — Kontrollü Sabit Noktalı Toplama](labs/74-checked-fixed-point-addition/notes.tr.md)
+- [Gün 75 — Kontrollü Sabit Noktalı Çarpma](labs/75-checked-fixed-point-multiplication/notes.tr.md)
 
 ## Reverse Engineering Nedir?
 
@@ -109,5 +110,5 @@ Bu repo hem kendi tekrar notlarım hem de konuya ilgi duyanlar için basit bir �
 
 ## En yeni lab
 
-- **Gün 74 — Kontrollü Sabit Noktalı Toplama**
-- [Türkçe notlar](labs/74-checked-fixed-point-addition/notes.tr.md) · [English notes](labs/74-checked-fixed-point-addition/notes.md) · [Uygulama](labs/74-checked-fixed-point-addition/checked_add.c)
+- **Gün 75 — Kontrollü Sabit Noktalı Çarpma**
+- [Türkçe notlar](labs/75-checked-fixed-point-multiplication/notes.tr.md) · [English notes](labs/75-checked-fixed-point-multiplication/notes.md) · [Uygulama](labs/75-checked-fixed-point-multiplication/checked_mul.c) · [Regresyon testleri](labs/75-checked-fixed-point-multiplication/test_checked_mul.c)
