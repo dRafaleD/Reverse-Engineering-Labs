@@ -88,6 +88,7 @@ The goal is to understand how compiled programs work internally by exploring top
 - [Day 73 — Fixed-Point Decoding and Range Validation](labs/73-fixed-point-decoding-and-range-validation/notes.md)
 - [Day 74 — Checked Fixed-Point Addition](labs/74-checked-fixed-point-addition/notes.md)
 - [Day 75 — Checked Fixed-Point Multiplication](labs/75-checked-fixed-point-multiplication/notes.md)
+- [Day 76 — Checked Fixed-Point Division](labs/76-checked-fixed-point-division/notes.md)
 
 ## Learning Approach
 
@@ -114,5 +115,5 @@ It serves as both a quick refresher for myself and a guide for others interested
 
 ## Latest lab
 
-- **Day 75 — Checked Fixed-Point Multiplication**
-- [English notes](labs/75-checked-fixed-point-multiplication/notes.md) · [Türkçe notlar](labs/75-checked-fixed-point-multiplication/notes.tr.md) · [Exercise](labs/75-checked-fixed-point-multiplication/checked_mul.c) · [Regression tests](labs/75-checked-fixed-point-multiplication/test_checked_mul.c)
+- **Day 76 — Checked Fixed-Point Division**
+- [English notes](labs/76-checked-fixed-point-division/notes.md) · [Türkçe notlar](labs/76-checked-fixed-point-division/notes.tr.md) · [Exercise](labs/76-checked-fixed-point-division/checked_div.c) · [Regression tests](labs/76-checked-fixed-point-division/test_checked_div.c)
