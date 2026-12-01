@@ -88,6 +88,7 @@ Amaç; C, assembly, bellek, binary formatları, debugging ve statik/dinamik anal
 - [Gün 73 — Sabit Noktalı Sayı Çözümleme ve Aralık Kontrolü](labs/73-fixed-point-decoding-and-range-validation/notes.tr.md)
 - [Gün 74 — Kontrollü Sabit Noktalı Toplama](labs/74-checked-fixed-point-addition/notes.tr.md)
 - [Gün 75 — Kontrollü Sabit Noktalı Çarpma](labs/75-checked-fixed-point-multiplication/notes.tr.md)
+- [Gün 76 — Kontrollü Sabit Noktalı Bölme](labs/76-checked-fixed-point-division/notes.tr.md)
 
 ## Reverse Engineering Nedir?
 
@@ -110,5 +111,5 @@ Bu repo hem kendi tekrar notlarım hem de konuya ilgi duyanlar için basit bir �
 
 ## En yeni lab
 
-- **Gün 75 — Kontrollü Sabit Noktalı Çarpma**
-- [Türkçe notlar](labs/75-checked-fixed-point-multiplication/notes.tr.md) · [English notes](labs/75-checked-fixed-point-multiplication/notes.md) · [Uygulama](labs/75-checked-fixed-point-multiplication/checked_mul.c) · [Regresyon testleri](labs/75-checked-fixed-point-multiplication/test_checked_mul.c)
+- **Gün 76 — Kontrollü Sabit Noktalı Bölme**
+- [Türkçe notlar](labs/76-checked-fixed-point-division/notes.tr.md) · [English notes](labs/76-checked-fixed-point-division/notes.md) · [Uygulama](labs/76-checked-fixed-point-division/checked_div.c) · [Regresyon testleri](labs/76-checked-fixed-point-division/test_checked_div.c)
