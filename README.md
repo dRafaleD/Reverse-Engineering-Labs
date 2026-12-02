@@ -89,6 +89,7 @@ The goal is to understand how compiled programs work internally by exploring top
 - [Day 74 — Checked Fixed-Point Addition](labs/74-checked-fixed-point-addition/notes.md)
 - [Day 75 — Checked Fixed-Point Multiplication](labs/75-checked-fixed-point-multiplication/notes.md)
 - [Day 76 — Checked Fixed-Point Division](labs/76-checked-fixed-point-division/notes.md)
+- [Day 77 — Fixed-Point Rounding and Remainders](labs/77-fixed-point-rounding-and-remainders/notes.md)
 
 ## Learning Approach
 
@@ -115,5 +116,5 @@ It serves as both a quick refresher for myself and a guide for others interested
 
 ## Latest lab
 
-- **Day 76 — Checked Fixed-Point Division**
-- [English notes](labs/76-checked-fixed-point-division/notes.md) · [Türkçe notlar](labs/76-checked-fixed-point-division/notes.tr.md) · [Exercise](labs/76-checked-fixed-point-division/checked_div.c) · [Regression tests](labs/76-checked-fixed-point-division/test_checked_div.c)
+- **Day 77 — Fixed-Point Rounding and Remainders**
+- [English notes](labs/77-fixed-point-rounding-and-remainders/notes.md) · [Türkçe notlar](labs/77-fixed-point-rounding-and-remainders/notes.tr.md) · [Exercise](labs/77-fixed-point-rounding-and-remainders/round_div.c) · [Regression tests](labs/77-fixed-point-rounding-and-remainders/test_round_div.c)
