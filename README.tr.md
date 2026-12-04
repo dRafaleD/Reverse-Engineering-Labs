@@ -90,6 +90,8 @@ Amaç; C, assembly, bellek, binary formatları, debugging ve statik/dinamik anal
 - [Gün 75 — Kontrollü Sabit Noktalı Çarpma](labs/75-checked-fixed-point-multiplication/notes.tr.md)
 - [Gün 76 — Kontrollü Sabit Noktalı Bölme](labs/76-checked-fixed-point-division/notes.tr.md)
 - [Gün 77 — Sabit Noktalı Yuvarlama ve Kalanlar](labs/77-fixed-point-rounding-and-remainders/notes.tr.md)
+- [Gün 78 — Sabit noktalı yuvarlama modu karşılaştırması](labs/78-fixed-point-rounding-mode-comparison/notes.tr.md)
+- [Gün 79 — Sabit noktalı gidiş dönüş hatası](labs/79-fixed-point-round-trip-error/notes.tr.md)
 
 ## Reverse Engineering Nedir?
 
@@ -112,5 +114,5 @@ Bu repo hem kendi tekrar notlarım hem de konuya ilgi duyanlar için basit bir �
 
 ## En yeni lab
 
-- **Gün 77 — Sabit Noktalı Yuvarlama ve Kalanlar**
-- [Türkçe notlar](labs/77-fixed-point-rounding-and-remainders/notes.tr.md) · [English notes](labs/77-fixed-point-rounding-and-remainders/notes.md) · [Uygulama](labs/77-fixed-point-rounding-and-remainders/round_div.c) · [Regresyon testleri](labs/77-fixed-point-rounding-and-remainders/test_round_div.c)
+- **Gün 79 — Sabit noktalı gidiş dönüş hatası**
+- [English notes](labs/79-fixed-point-round-trip-error/notes.md) · [Türkçe notlar](labs/79-fixed-point-round-trip-error/notes.tr.md) · [Exercise and checks](labs/79-fixed-point-round-trip-error/lab.c)
