@@ -90,6 +90,8 @@ The goal is to understand how compiled programs work internally by exploring top
 - [Day 75 — Checked Fixed-Point Multiplication](labs/75-checked-fixed-point-multiplication/notes.md)
 - [Day 76 — Checked Fixed-Point Division](labs/76-checked-fixed-point-division/notes.md)
 - [Day 77 — Fixed-Point Rounding and Remainders](labs/77-fixed-point-rounding-and-remainders/notes.md)
+- [Day 78 — Fixed-Point Rounding Mode Comparison](labs/78-fixed-point-rounding-mode-comparison/notes.md)
+- [Day 79 — Fixed-Point Round Trip Error](labs/79-fixed-point-round-trip-error/notes.md)
 
 ## Learning Approach
 
@@ -116,5 +118,5 @@ It serves as both a quick refresher for myself and a guide for others interested
 
 ## Latest lab
 
-- **Day 77 — Fixed-Point Rounding and Remainders**
-- [English notes](labs/77-fixed-point-rounding-and-remainders/notes.md) · [Türkçe notlar](labs/77-fixed-point-rounding-and-remainders/notes.tr.md) · [Exercise](labs/77-fixed-point-rounding-and-remainders/round_div.c) · [Regression tests](labs/77-fixed-point-rounding-and-remainders/test_round_div.c)
+- **Day 79 — Fixed-Point Round Trip Error**
+- [English notes](labs/79-fixed-point-round-trip-error/notes.md) · [Türkçe notlar](labs/79-fixed-point-round-trip-error/notes.tr.md) · [Exercise and checks](labs/79-fixed-point-round-trip-error/lab.c)
