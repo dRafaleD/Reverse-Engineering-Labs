@@ -93,6 +93,7 @@ Amaç; C, assembly, bellek, binary formatları, debugging ve statik/dinamik anal
 - [Gün 78 — Sabit noktalı yuvarlama modu karşılaştırması](labs/78-fixed-point-rounding-mode-comparison/notes.tr.md)
 - [Gün 79 — Sabit noktalı gidiş dönüş hatası](labs/79-fixed-point-round-trip-error/notes.tr.md)
 - [Gün 80 — Sabit Noktalı Yuvarlama Hatası Birikimi](labs/80-fixed-point-rounding-error-accumulation/notes.tr.md)
+- [Gün 81 — Sabit Noktalı Sayılarda Doyurma ve Reddetme](labs/81-fixed-point-saturation-and-rejection/notes.tr.md)
 
 ## Reverse Engineering Nedir?
 
@@ -115,5 +116,5 @@ Bu repo hem kendi tekrar notlarım hem de konuya ilgi duyanlar için basit bir �
 
 ## En yeni lab
 
-- **Gün 80 — Sabit Noktalı Yuvarlama Hatası Birikimi**
-- [Türkçe notlar](labs/80-fixed-point-rounding-error-accumulation/notes.tr.md) · [English notes](labs/80-fixed-point-rounding-error-accumulation/notes.md) · [Uygulama](labs/80-fixed-point-rounding-error-accumulation/lab.c) · [Regresyon testleri](labs/80-fixed-point-rounding-error-accumulation/test_lab.c)
+- **Gün 81 — Sabit Noktalı Sayılarda Doyurma ve Reddetme**
+- [Türkçe notlar](labs/81-fixed-point-saturation-and-rejection/notes.tr.md) · [English notes](labs/81-fixed-point-saturation-and-rejection/notes.md) · [Uygulama](labs/81-fixed-point-saturation-and-rejection/lab.c) · [Regresyon testleri](labs/81-fixed-point-saturation-and-rejection/test_lab.c)
